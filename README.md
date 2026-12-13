@@ -5,7 +5,8 @@
 [![Project Page](https://img.shields.io/badge/Project%20Page-Live-14532d)](https://saaillab.github.io/trustworthy-ai-iclr2026/)
 [![SAAIL Lab Summary](https://img.shields.io/badge/SAAIL%20Lab-ICLR%202026-0f172a)](https://saaillab.github.io/papers/trustworthy-ai-iclr2026/)
 [![OpenReview Forum](https://img.shields.io/badge/OpenReview-RCEEHTbSDk-b45309)](https://openreview.net/forum?id=RCEEHTbSDk)
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-14532d.svg)](LICENSE)
+[![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-14532d.svg)](LICENSE)
+[![Data License: CC BY-NC 4.0](https://img.shields.io/badge/Data%20License-CC_BY--NC_4.0-0f172a.svg)](DATA_LICENSE.md)
 
 **Authors:** Patrick Vincent Ndowo, Innocent Nyalala  
 **Affiliation:** SAAIL Lab, School of Engineering and Science, Indian Institute of Technology Madras Zanzibar, Tanzania  
@@ -24,9 +25,9 @@ Subgroup fairness disparities, spurious-shortcut sensitivity, and out-of-distrib
 
 | Failure Mode (Usually Siloed) | Shared Data-Centric Root | Dynamic Data Re-weighting (DDR) Effect |
 |---|---|---|
-| **Algorithmic Unfairness** | Minority subgroup under-representation & spurious group correlation | Up-weights vulnerable minority examples to elevate Worst-Group Accuracy |
+| **Algorithmic Unfairness** | Minority subgroup under-representation & spurious group correlation | Up-weights vulnerable minority examples to raise Worst-Group Accuracy |
 | **Shortcut Fragility** | Non-causal texture/background cues dominating empirical risk minimization | Introspection penalizes easy shortcut-exploiting predictions cleanly |
-| **OOD Distribution Shift** | Covariate mismatch between controlled train splits and deployment domains | Improves generalization robustness without explicit group attribute labels |
+| **OOD Distribution Shift** | Covariate mismatch between controlled train splits and deployment domains | Improves out-of-domain generalization without explicit group attribute labels |
 
 ---
 
@@ -52,7 +53,7 @@ Standard Group-DRO algorithms mitigate majority-shortcut memorization only when 
 | Evaluation Dimension | Benchmark Challenge | Reported Metric & Verification Goal |
 |---|---|---|
 | **Subgroup Fairness** | Minority group imbalance without explicit training labels | **Worst-Group Accuracy (WGA)** improvement over ERM baselines |
-| **Spurious Shortcut Robustness** | Background / domain attributes correlated with labels | Reduced generalization gap between aligned vs. conflicting groups |
+| **Spurious Shortcut Resistance** | Background / domain attributes correlated with labels | Reduced generalization gap between aligned vs. conflicting groups |
 | **Out-of-Distribution Shift** | Covariate shifts from lab/curated sets to natural acquisitions | Elevated balanced accuracy & calibration stability out-of-domain |
 | **Post-Audit Accountability** | Connecting fairness, shortcuts, and OOD shift in one pass | Reproducible seeds & inspection-free dynamic sample weights |
 
@@ -66,7 +67,7 @@ Accepted and presented at the **ICLR 2026 Workshop on Principled Design for Trus
 - **Target Applications:** Subgroup-blind debiasing in low-resource vision and clinical ML where explicit nuisance labels cannot be annotated cleanly at scale
 - **Companion Audit Tooling:** Integrates naturally with SAAIL Lab deployment-gap (`DGS-Bench`) and dataset-representation (`DSA 2026`) verification workflows
 - **Author Profiles:** [Innocent Nyalala](https://inyalala.github.io/) · [Patrick Vincent Ndowo](https://www.linkedin.com/in/patrick-ndowo/) · [SAAIL Lab (IIT Madras Zanzibar)](https://saaillab.github.io/)
-- **Research License:** Released under [CC BY-NC 4.0](LICENSE).
+- **Research License:** Source code is licensed under the [MIT License](LICENSE); workshop documentation and visual assets are released under [CC BY-NC 4.0](DATA_LICENSE.md).
 
 ---
 
@@ -74,7 +75,6 @@ Accepted and presented at the **ICLR 2026 Workshop on Principled Design for Trus
 
 - **DGS-Bench (`DLI 2026 Best Poster Award`):** Quantifies deployment gap mirages on 19,397 smallholder field captures -> [Paper Page](https://saaillab.github.io/papers/dgs-bench/)
 - **Auditing Representation (`DSA 2026 Kampala`):** Proposes the 6-item AgriAI Bias Card comparing PlantVillage vs. iCassava & iBean -> [Paper Page](https://saaillab.github.io/papers/auditing-crop-datasets-dsa2026/)
-- **CropGuardNet (`Manuscript Under Review`):** Eliminates 80,238 leaked PlantVillage copies via UUID & 64-bit pHash auditing -> [GitHub Repo](https://github.com/saaillab/CropGuardNet)
 - **ETRI Journal (2026):** Compositional Explanation Evidence Ratio (`100% EER`) under background shift (`DOI: 10.4218/etrij.2026-0225`) -> [Paper Page](https://saaillab.github.io/papers/clove-xai-etri2026/)
 
 ---
@@ -85,6 +85,7 @@ Accepted and presented at the **ICLR 2026 Workshop on Principled Design for Trus
 trustworthy-ai-iclr2026/
 ├── README.md
 ├── LICENSE
+├── DATA_LICENSE.md
 ├── CITATION.cff
 └── docs/
     ├── index.html                           # Standalone ICLR 2026 project page
@@ -112,7 +113,7 @@ trustworthy-ai-iclr2026/
 
 ## License
 
-&copy; 2026 Innocent Nyalala & SAAIL Lab, Indian Institute of Technology Madras Zanzibar. Released under [CC BY-NC 4.0](LICENSE).
+&copy; 2026 Innocent Nyalala & SAAIL Lab, Indian Institute of Technology Madras Zanzibar. Source code is licensed under the [MIT License](LICENSE); documentation and workshop artifacts are released under [CC BY-NC 4.0](DATA_LICENSE.md).
 
 
 Maintained by **[SAAIL Lab](https://saaillab.github.io/)** · School of Engineering and Science, Indian Institute of Technology Madras Zanzibar · PI: **[Innocent Nyalala](https://www.iitmz.ac.in/schools/engineering-and-science/faculty/prof-innocent-nyalala)**.
