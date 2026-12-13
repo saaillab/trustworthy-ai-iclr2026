@@ -73,9 +73,9 @@ Accepted and presented at the **ICLR 2026 Workshop on Principled Design for Trus
 
 ## Links Across SAAIL Lab Responsible AI Studies
 
-- **DGS-Bench (`DLI 2026 Best Poster Award`):** Quantifies deployment gap mirages on 19,397 smallholder field captures -> [Paper Page](https://saaillab.github.io/papers/dgs-bench/)
-- **Auditing Representation (`DSA 2026 Kampala`):** Proposes the 6-item AgriAI Bias Card comparing PlantVillage vs. iCassava & iBean -> [Paper Page](https://saaillab.github.io/papers/auditing-crop-datasets-dsa2026/)
-- **ETRI Journal (2026):** Compositional Explanation Evidence Ratio (`100% EER`) under background shift (`DOI: 10.4218/etrij.2026-0225`) -> [Paper Page](https://saaillab.github.io/papers/clove-xai-etri2026/)
+- **DGS-Bench (`DLI 2026 Best Poster Award`):** Quantifies deployment gap mirages on 19,397 smallholder field images ([Paper Page](https://saaillab.github.io/papers/dgs-bench/))
+- **Auditing Representation (`DSA 2026 Kampala`):** Proposes the 6-item AgriAI Bias Card comparing PlantVillage vs. iCassava & iBean ([Paper Page](https://saaillab.github.io/papers/auditing-crop-datasets-dsa2026/))
+- **ETRI Journal (2026):** Compositional Explanation Evidence Ratio (`100% EER`) under background shift (`DOI: 10.4218/etrij.2026-0225`) ([Paper Page](https://saaillab.github.io/papers/clove-xai-etri2026/))
 
 ---
 
